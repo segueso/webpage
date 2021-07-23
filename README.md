@@ -3,7 +3,7 @@
 ## General Information
 This project is the frontend of my personal webpage at the Apache HTTP Server at ETH. It can be accessed via the link <a href="https://n.ethz.ch/~rpedro">https://n.ethz.ch/~rpedro</a> .</br>
 
-The server is connected to this repository: pushing to master starts a deployment in the Webpage.
+The deploy.sh script deploys the newest version of the files to the server.
 
 The page is generated using <a href="https://getbootstrap.com/docs/5.0/getting-started/introduction/">Bootstrap v5.0</a>. For the full functionality, Javascript is required. If you wish to change the colors and general design, I suggest taking a look at <a href="https://sass-lang.com/guide">Sass</a> and simply change the standard variables.
 
