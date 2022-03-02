@@ -1,0 +1,4 @@
+AuthType shibboleth
+ShibRequireSession On
+ShibRedirectToSSL 443
+require uniqueID 285879@ethz.ch
