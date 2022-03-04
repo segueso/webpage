@@ -1,7 +1,9 @@
 # Personal ETH Webpage
 
 ## General Information
-This project is the frontend of my personal webpage at the Apache HTTP Server at ETH. It can be accessed via the link <a href="https://n.ethz.ch/~guerrers">https://n.ethz.ch/~guerrers</a> .</br>
+This project is the frontend of my personal webpage at the Apache HTTP Server at ETH.
+
+The website can be accessed via the link <a href="https://n.ethz.ch/~guerrers">https://n.ethz.ch/~guerrers</a> .</br>
 
 The deploy.sh script deploys the newest version of the files to the server.
 
